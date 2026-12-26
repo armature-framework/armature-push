@@ -66,7 +66,9 @@ armature-http-client = { version = "0.4", optional = true }
 [dev-dependencies]
 cargo-husky = { version = "1.5", default-features = false, features = ["user-hooks"] }
 tokio = { version = "1.53", features = ["rt-multi-thread", "macros", "sync", "time", "net", "io-util", "fs", "test-util"] }
-armature-testkit = { path = "../armature-testkit" }
+# Unpublished, so it comes from git. A path to a sibling checkout stops
+# Dependabot from reading this manifest. Cargo drops the entry on publish.
+armature-testkit = { git = "https://github.com/armature-framework/armature-testkit", branch = "develop" }
 # Test keys are generated at test time (no committed private keys). aws-lc-rs
 # is already in the graph via jsonwebtoken's `aws_lc_rs` backend.
 aws-lc-rs = "1"
