@@ -58,7 +58,7 @@ web-push = { version = "0.11", default-features = false, optional = true }
 # with an RSA service-account key on every token refresh. aws-lc-rs is already
 # the rustls backend used throughout the workspace, and matches armature-jwt
 # and armature-auth.
-jsonwebtoken = { version = "11.0", optional = true, default-features = false, features = ["use_pem", "aws_lc_rs"] }
+jsonwebtoken = { version = "12.0", optional = true, default-features = false, features = ["use_pem", "aws_lc_rs"] }
 
 # Shared SSRF guard (address classification) for Web Push endpoints.
 armature-http-client = { version = "0.4", optional = true }
